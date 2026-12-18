@@ -1,3 +1,3 @@
 # Encryption keys
-AES_KEY = b'Yg&tc%DEuh6%Zc^8'
-AES_IV = b'6oyZDr22E3ychjM%'
+AES_KEY = b'4>!?DM*4U+:T$.4'
+AES_IV = b'tru1*eN!tIC.b}j~'
