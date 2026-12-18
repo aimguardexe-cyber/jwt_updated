@@ -79,7 +79,7 @@ def process_token(uid, password):
         "X-GA-SV": "1790603268",
         "Authorization": "Bearer",
         "X-GA": "v1 1",
-        "ReleaseVersion": "OB55",
+        "ReleaseVersion": "OB56",
         "Content-Type": "application/x-www-form-urlencoded",
         "X-Unity-Version": "2018.4.12f1",
     }
